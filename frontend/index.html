@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssignFlow Hub - Premium Infrastructure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            /* Professional Light Theme Defaults */
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --sidebar-color: #0f172a;
+            --sidebar-text: #f8fafc;
+            --text-color: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --surface-color: #ffffff;
+            --accent-color: #2563eb;
+            --border-radius: 12px;
+            --sidebar-width: 280px;
+            --font-family: 'Inter', sans-serif;
+            --font-family-heading: 'Inter', sans-serif;
+            --font-size-base: 16px;
+            --shadow-soft: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-medium: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --transition-speed: 200ms;
+            --header-height: 72px;
+            --page-padding: 32px;
+        }
+
+        body { 
+            font-family: var(--font-family);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-size: var(--font-size-base);
+            overflow-x: hidden;
+            line-height: 1.6;
+            transition: background-color var(--transition-speed) ease;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-family-heading);
+            font-weight: 700;
+            color: var(--text-color);
+            letter-spacing: -0.025em;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        .glass { 
+            background: var(--surface-color); 
+            border: 1px solid var(--border-color); 
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .card-hover:hover {
+            box-shadow: var(--shadow-medium);
+            transform: translateY(-2px);
+        }
+        
+        .form-input { 
+            background: #ffffff; 
+            border: 1px solid var(--border-color); 
+            border-radius: 8px; 
+            color: var(--text-color); 
+            padding: 12px 16px; 
+            outline: none; 
+            transition: all var(--transition-speed) ease;
+            font-size: 0.875rem;
+        }
+        .form-input:focus { 
+            border-color: var(--primary-color); 
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1); 
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-radius: 8px;
+            font-weight: 600;
+            padding: 12px 24px;
+            transition: all var(--transition-speed) ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+        }
+        
+        .sidebar-item-active { 
+            background: rgba(255, 255, 255, 0.1); 
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Status Badges */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .badge-success { background: #ecfdf5; color: #059669; }
+        .badge-warning { background: #fffbeb; color: #d97706; }
+        .badge-error { background: #fef2f2; color: #dc2626; }
+        .badge-info { background: #eff6ff; color: #2563eb; }
+
+        @media (max-width: 768px) {
+            :root {
+                --sidebar-width: 100%;
+                --page-padding: 16px;
+            }
+        }
+
+        /* ─── Responsive Images & Media (QR codes, logos, profiles, docs) ──── */
+        img,
+        svg,
+        video,
+        canvas,
+        iframe,
+        embed,
+        object {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* QR code images must never overflow their container */
+        .qr-image,
+        img[alt*="QR"],
+        img[alt*="qr"],
+        img[class*="qr"] {
+            max-width: 100%;
+            max-height: 220px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Profile images */
+        .profile-img,
+        img[class*="profile"],
+        img[class*="avatar"] {
+            max-width: 100%;
+            width: auto;
+            height: auto;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Uploaded document previews */
+        .doc-preview,
+        img[class*="document"],
+        img[class*="preview"] {
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* ─── Prevent horizontal overflow globally ───────────────────────── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+
+        /* ─── Responsive Tables ──────────────────────────────────────────── */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        table {
+            min-width: 600px;
+        }
+
+        @media (max-width: 640px) {
+            table {
+                font-size: 0.75rem;
+            }
+        }
+
+        /* ─── Responsive Modals ──────────────────────────────────────────── */
+        .modal-container,
+        [class*="modal"] > div {
+            width: 100%;
+            max-width: min(90vw, 600px);
+            margin: auto;
+        }
+
+        /* ─── Responsive Cards ───────────────────────────────────────────── */
+        @media (max-width: 640px) {
+            .card-grid,
+            .stats-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        /* ─── Responsive Forms ───────────────────────────────────────────── */
+        @media (max-width: 768px) {
+            .form-row {
+                flex-direction: column !important;
+            }
+            .form-row > * {
+                width: 100% !important;
+            }
+        }
+
+        /* ─── Touch-friendly Buttons ─────────────────────────────────────── */
+        @media (max-width: 768px) {
+            button,
+            .btn-primary,
+            [role="button"] {
+                min-height: 44px;
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
+
+        /* ─── Hamburger Toggle (mobile sidebar) ──────────────────────────── */
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--text-color);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .sidebar-collapsed {
+                transform: translateX(-100%);
+                position: fixed;
+                top: 0;
+                left: 0;
+                height: 100vh;
+                z-index: 999;
+                transition: transform 0.3s ease;
+            }
+
+            .sidebar-open {
+                transform: translateX(0);
+            }
+
+            .sidebar-overlay {
+                display: none;
+                position: fixed;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.5);
+                z-index: 998;
+            }
+
+            .sidebar-overlay.active {
+                display: block;
+            }
+        }
+
+        /* ─── Responsive Chat / Message Wrap ─────────────────────────────── */
+        .chat-bubble,
+        [class*="message-bubble"] {
+            max-width: min(80%, 480px);
+            word-break: break-word;
+            overflow-wrap: anywhere;
+        }
+
+        /* ─── Logo Sizing ─────────────────────────────────────────────────── */
+        .logo-img,
+        img[alt*="logo"],
+        img[alt*="Logo"] {
+            max-width: 180px;
+            height: auto;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="antialiased">
+    <div id="root"></div>
+<script type="module" src="/src/app/main.tsx"></script>
+</body>
+</html>

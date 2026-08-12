@@ -1,0 +1,460 @@
+{
+  "orders": [
+    {
+      "id": "SRMAP001",
+      "userId": "nr0qhcriq",
+      "userName": "User",
+      "userEmail": "naveennese06@gmail.com",
+      "userPhone": "",
+      "collegeId": "1",
+      "collegeName": "SRM University AP",
+      "subject": "",
+      "assignmentType": "Soft Copy",
+      "deadline": "2026-07-28",
+      "description": "s",
+      "files": [],
+      "amount": 10,
+      "status": "PENDING_PAYMENT",
+      "createdAt": 1784790686089,
+      "isUrgent": false,
+      "pricingSnapshot": {
+        "serviceId": "1",
+        "serviceLabel": "Assignment Soft Copy",
+        "priceType": "PER_PAGE",
+        "basePrice": 10,
+        "pageCount": 1,
+        "paperCost": 0,
+        "paperCharge": 0,
+        "paperPricePerPage": 0,
+        "materialCost": 0,
+        "urgencyCharge": 0,
+        "couponDiscount": 0,
+        "finalTotal": 10
+      },
+      "discountAmount": 0,
+      "needHardCopy": false,
+      "hardCopyPages": 1,
+      "paperPricePerPage": 0,
+      "paperCharge": 0,
+      "needMaterial": false,
+      "materialCost": 0,
+      "urgencyCharge": 0,
+      "finalDueAmount": 10,
+      "timeline": [
+        {
+          "status": "PENDING_PAYMENT",
+          "updatedBy": "naveen",
+          "updatedById": "nr0qhcriq",
+          "timestamp": 1784790686089,
+          "remarks": "Order submitted by customer"
+        }
+      ],
+      "rejectedBy": [],
+      "statusHistory": [
+        {
+          "status": "PENDING_PAYMENT",
+          "timestamp": 1784790720831
+        }
+      ]
+    }
+  ],
+  "colleges": [
+    {
+      "id": "1",
+      "name": "SRM University AP",
+      "shortName": "SRMAP",
+      "adminName": "Admin",
+      "adminEmail": "admin@srmap.edu.in",
+      "status": "active",
+      "addedDate": "2024-01-01",
+      "isApproved": true,
+      "isFrozen": false
+    },
+    {
+      "id": "2",
+      "name": "VIT University",
+      "shortName": "VIT",
+      "adminName": "Admin",
+      "adminEmail": "admin@vit.edu.in",
+      "status": "active",
+      "addedDate": "2024-01-01",
+      "isApproved": true,
+      "isFrozen": false
+    }
+  ],
+  "applications": [],
+  "salaries": [],
+  "users": [
+    {
+      "id": "main-head",
+      "adminId": "HEAD01",
+      "name": "Anantapuramu Mohammad Rehan",
+      "email": "mhdrihan2007@gmail.com",
+      "role": "DBA",
+      "password": "$2b$10$Z5zH2UoI0a66.Ylwfpv.I.rmA6ObRmHYuNXdLUR9XGCIyJCMFWp/W",
+      "phone": "0000000000",
+      "accountStatus": "ACTIVE",
+      "emailVerified": true,
+      "phoneVerified": true,
+      "permissions": {
+        "canViewOrders": true,
+        "canUpdateStatus": true,
+        "canViewPayments": true,
+        "canManageColleges": true,
+        "canManageSettings": true,
+        "canViewAnalytics": true
+      },
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Im1haW4taGVhZCIsImlhdCI6MTc4NDc5MDczNywiZXhwIjoxNzg1Mzk1NTM3fQ.DXoIewb8I5W05xs1PvJHfWyYhJNHr6rgK7mido8LwRk",
+      "lastLogin": 1784790737631,
+      "_id": "main-head",
+      "userId": "HEAD01"
+    }
+  ],
+  "support_tickets": [],
+  "ticket_messages": [],
+  "notifications": [
+    {
+      "id": "03ccj95x6",
+      "isRead": true,
+      "timestamp": 1784790687879,
+      "targetUserId": null,
+      "isGlobal": true,
+      "title": "New Order Received",
+      "message": "New order for  from naveen"
+    }
+  ],
+  "settings": {
+    "general": {
+      "websiteName": "AssignServiceHub",
+      "supportEmail": "support@assignservicehub.com",
+      "supportPhone": "+91 0000000000",
+      "maintenanceMode": false,
+      "allowNewOrders": true,
+      "allowApplications": true,
+      "collegeApprovalNotification": true,
+      "logoUrl": ""
+    },
+    "design": {
+      "colors": {
+        "primary": "#2563eb",
+        "background": "#f8fafc",
+        "sidebar": "#0f172a",
+        "secondary": "#4f46e5",
+        "surface": "#ffffff",
+        "text": "#1e293b",
+        "accent": "#2563eb",
+        "border": "#e2e8f0",
+        "success": "#10b981",
+        "warning": "#f59e0b",
+        "error": "#ef4444",
+        "header": "#ffffff"
+      },
+      "fontFamilyHeading": "Inter",
+      "fontFamilyBody": "Inter",
+      "fontFamilyNav": "Inter",
+      "fontSizeBase": 16,
+      "fontSizeMobile": 14,
+      "fontWeightBase": 400,
+      "fontWeightHeading": 700,
+      "letterSpacing": -0.02,
+      "lineHeight": 1.6,
+      "textSmoothing": true,
+      "layoutMode": "comfortable",
+      "borderRadius": 12,
+      "sidebarWidth": 280,
+      "sidebarPosition": "left",
+      "headerHeight": 72,
+      "pagePadding": 32,
+      "cardSpacing": 24,
+      "shadowDepth": "soft",
+      "pageOverrides": {},
+      "pageAccess": {
+        "LANDING": {
+          "enabled": true,
+          "allowedRoles": [
+            "CUSTOMER",
+            "DBA",
+            "WRITER"
+          ]
+        },
+        "ORDER": {
+          "enabled": true,
+          "allowedRoles": [
+            "CUSTOMER",
+            "DBA"
+          ]
+        },
+        "HISTORY": {
+          "enabled": true,
+          "allowedRoles": [
+            "CUSTOMER",
+            "DBA"
+          ]
+        },
+        "APPLY": {
+          "enabled": true,
+          "allowedRoles": [
+            "CUSTOMER",
+            "DBA"
+          ]
+        },
+        "DASHBOARD": {
+          "enabled": true,
+          "allowedRoles": [
+            "DBA",
+            "WRITER"
+          ]
+        },
+        "ANALYTICS": {
+          "enabled": true,
+          "allowedRoles": [
+            "DBA"
+          ]
+        },
+        "SETTINGS": {
+          "enabled": true,
+          "allowedRoles": [
+            "DBA"
+          ]
+        },
+        "CHAT": {
+          "enabled": true,
+          "allowedRoles": [
+            "DBA"
+          ]
+        }
+      },
+      "animationIntensity": "low",
+      "transitionDuration": 200,
+      "easingStyle": "ease",
+      "visibility": {
+        "showDashboardWidgets": true,
+        "showRevenueCharts": true,
+        "showPayoutCharts": true,
+        "showEmptyStateIcons": true,
+        "showSkeletonScreens": true
+      },
+      "highContrast": false,
+      "reducedMotion": false,
+      "increasedClickableArea": false,
+      "focusOutlineVisible": true
+    },
+    "security": {
+      "twoFactor": false,
+      "sessionTimeoutMinutes": 30,
+      "lockAccountAfterFailedAttempts": 5,
+      "auditLoggingEnabled": true,
+      "forcePasswordChangeOnFirstLogin": false,
+      "defaultAdminPassword": "password",
+      "forcePasswordResetAll": false,
+      "otp": {
+        "mode": "EMAIL",
+        "length": 6,
+        "expiryMinutes": 10,
+        "maxAttempts": 3,
+        "resendCooldownSeconds": 60,
+        "registrationEnabled": true,
+        "forgotPasswordEnabled": true
+      }
+    },
+    "pricingEngine": {
+      "services": [
+        {
+          "id": "1",
+          "name": "Assignment Soft Copy",
+          "priceType": "PER_PAGE",
+          "price": 10,
+          "isActive": true,
+          "paperPricingEnabled": false,
+          "paperPricePerPage": 0,
+          "materialCostEnabled": false,
+          "materialCost": 0,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 150
+        },
+        {
+          "id": "2",
+          "name": "Assignment Hard Copy",
+          "priceType": "PER_PAGE",
+          "price": 10,
+          "isActive": true,
+          "paperPricingEnabled": true,
+          "paperPricePerPage": 2,
+          "materialCostEnabled": false,
+          "materialCost": 0,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 150
+        },
+        {
+          "id": "3",
+          "name": "Record Writing",
+          "priceType": "PER_PAGE",
+          "price": 15,
+          "isActive": true,
+          "paperPricingEnabled": true,
+          "paperPricePerPage": 1,
+          "materialCostEnabled": true,
+          "materialCost": 120,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 200
+        },
+        {
+          "id": "4",
+          "name": "Notes Writing",
+          "priceType": "PER_PAGE",
+          "price": 12,
+          "isActive": true,
+          "paperPricingEnabled": false,
+          "paperPricePerPage": 0,
+          "materialCostEnabled": true,
+          "materialCost": 80,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 120
+        },
+        {
+          "id": "5",
+          "name": "Research Paper",
+          "priceType": "FIXED",
+          "price": 500,
+          "isActive": true,
+          "paperPricingEnabled": false,
+          "paperPricePerPage": 0,
+          "materialCostEnabled": false,
+          "materialCost": 0,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 150
+        },
+        {
+          "id": "6",
+          "name": "Project",
+          "priceType": "FIXED",
+          "price": 1000,
+          "isActive": true,
+          "paperPricingEnabled": false,
+          "paperPricePerPage": 0,
+          "materialCostEnabled": false,
+          "materialCost": 0,
+          "urgencyChargeEnabled": true,
+          "urgencyCharge": 150
+        }
+      ],
+      "updatedAt": 1784790582863
+    },
+    "orderControl": {
+      "pauseOrders": false,
+      "maxOrdersPerDay": 50,
+      "maxOrdersPerCollege": 20,
+      "allowMultiplePerDay": true,
+      "minDeadlineDays": 1,
+      "defaultStatus": "PENDING_PAYMENT",
+      "requirePaymentBeforeSubmission": true,
+      "urgencyChargeEnabled": true,
+      "urgencyChargeAmount": 150,
+      "autoCloseDays": 7,
+      "autoLockHours": 24
+    },
+    "displayControl": {
+      "customLabels": {},
+      "visibleAssignmentTypes": [
+        "Hard Copy",
+        "Soft Copy",
+        "Record Writing",
+        "Notes Writing",
+        "Other"
+      ]
+    },
+    "userData": {
+      "autoFillEnabled": true,
+      "allowEditAutoFill": true,
+      "enforceGmailOnly": true,
+      "enforceNumericPhone": true,
+      "showOrderHistory": true,
+      "enforceDeadlineValidation": true
+    },
+    "payment": {
+      "upiId": "9493442754@fam",
+      "qrCodeUrl": "https://i.ibb.co/3sS7K8L/qr-new.png",
+      "qrEnabled": true,
+      "manualUpiEnabled": true,
+      "proofMandatory": false,
+      "verificationMode": "MANUAL",
+      "timeoutMinutes": 15,
+      "refundEnabled": false,
+      "paymentWaitingTime": 60
+    },
+    "finance": {
+      "adminCommissionPct": 15,
+      "payoutHistory": []
+    },
+    "economics": {
+      "globalCommissionPct": 50,
+      "pauseSalaryCalc": false,
+      "writerPayoutPct": 40,
+      "adminPayoutPct": 10,
+      "sharingConfig": {
+        "headAdminPct": 5,
+        "collegeAdminPct": 5
+      }
+    },
+    "recruitment": {
+      "joinFormEnabled": true,
+      "requireHandwriting": true,
+      "autoApproveApplications": false,
+      "requireUpiForSalary": true
+    },
+    "writerMgmt": {
+      "allowSelfUpload": true,
+      "maxTasksPerWriter": 5,
+      "lockAfterIncomplete": 3
+    },
+    "fileUpload": {
+      "allowedTypes": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "maxSizeMB": 10,
+      "allowMultiple": false,
+      "autoDeleteFiles": false
+    },
+    "branding": {
+      "homepageHeadline": "Assignment Writing Services",
+      "serviceDescription": "Get your assignments done by experts.",
+      "footerText": "© 2024 AssignServiceHub • Premium Infrastructure"
+    },
+    "chat": {
+      "messages": []
+    },
+    "auditLogs": [
+      {
+        "id": "rzkh3s3lg",
+        "action": "LOGIN",
+        "adminId": "system",
+        "adminName": "System",
+        "timestamp": 1784790704588,
+        "details": "Authorized access for mhdrihan2007@gmail.com"
+      },
+      {
+        "id": "tz7bwtxix",
+        "action": "LOGOUT",
+        "adminId": "nr0qhcriq",
+        "adminName": "naveen",
+        "timestamp": 1784790696704,
+        "details": "Session terminated for naveennese06@gmail.com"
+      },
+      {
+        "id": "d4cuh8m41",
+        "action": "ORDER_PLACED",
+        "adminId": "nr0qhcriq",
+        "adminName": "naveen",
+        "timestamp": 1784790687879,
+        "details": "New job #SRMAP001"
+      }
+    ]
+  },
+  "auditLogs": [],
+  "maintenance_logs": [],
+  "coupons": [],
+  "campaigns": [],
+  "claimedCoupons": []
+}
